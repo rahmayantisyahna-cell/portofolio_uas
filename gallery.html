@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gallery | Portofolio</title>
+  <link rel="stylesheet" href="css/neo.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html" data-t="panggilan">Portofolio</a>
+    <button id="menu" aria-label="Menu" aria-expanded="false">Menu</button>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="gallery.html" class="aktif" aria-current="page">Gallery</a>
+      <a href="cv.html">CV</a>
+      <a href="contact.html">Contact</a>
+      <button id="tema">Ganti tema</button>
+    </nav>
+  </header>
+  <main>
+    <h1>Proyek dan dokumentasi</h1><div id="filter" aria-label="Filter galeri"></div><div class="grid" id="galeri"></div><dialog id="lightbox"><img alt=""><p></p><form method="dialog"><button class="btn">Tutup</button></form></dialog>
+  </main>
+  <footer>&copy; <span id="tahun"></span> <span data-t="nama"></span></footer>
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/fitur.js"></script>
+  <script src="js/extra.js"></script>
+  <script src="js/neo.js"></script>
+</body>
+</html>

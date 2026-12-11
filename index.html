@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | Portofolio</title>
+  <link rel="stylesheet" href="css/neo.css">
+  <script>try{if(!sessionStorage.getItem('intro')&&!matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.add('intro');setTimeout(function(){document.documentElement.classList.remove('intro')},8000)}}catch(e){}</script>
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html" data-t="panggilan">Portofolio</a>
+    <button id="menu" aria-label="Menu" aria-expanded="false">Menu</button>
+    <nav>
+      <a href="index.html" class="aktif" aria-current="page">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="cv.html">CV</a>
+      <a href="contact.html">Contact</a>
+      <button id="tema">Ganti tema</button>
+    </nav>
+  </header>
+  <main>
+    <section class="hero"><div><p>Halo, saya</p><h1 data-t="nama"></h1><p class="typing"><span id="typing"></span></p><p data-t="ringkas"></p><a class="btn" href="gallery.html">Explore My Universe</a> <a class="btn alt" href="contact.html">Contact Me</a></div><img class="foto" src="img/foto.jpeg" alt="Foto profil"></section>
+  </main>
+  <footer>&copy; <span id="tahun"></span> <span data-t="nama"></span></footer>
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/fitur.js"></script>
+  <script src="js/extra.js"></script>
+  <script src="js/neo.js"></script>
+</body>
+</html>

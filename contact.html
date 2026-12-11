@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Portofolio</title>
+  <link rel="stylesheet" href="css/neo.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html" data-t="panggilan">Portofolio</a>
+    <button id="menu" aria-label="Menu" aria-expanded="false">Menu</button>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="cv.html">CV</a>
+      <a href="contact.html" class="aktif" aria-current="page">Contact</a>
+      <button id="tema">Ganti tema</button>
+    </nav>
+  </header>
+  <main>
+    <h1>Hubungi saya</h1><div class="two"><form id="form" novalidate><label>Nama<input name="nama"></label><label>Email<input name="email" type="email"></label><label>Pesan<textarea name="pesan" rows="5"></textarea></label><p id="status" role="status"></p><button class="btn">Kirim lewat WhatsApp</button></form><dl id="kontak"></dl></div>
+  </main>
+  <footer>&copy; <span id="tahun"></span> <span data-t="nama"></span></footer>
+  <script src="js/data.js"></script>
+  <script src="js/script.js"></script>
+  <script src="js/fitur.js"></script>
+  <script src="js/extra.js"></script>
+  <script src="js/neo.js"></script>
+</body>
+</html>
